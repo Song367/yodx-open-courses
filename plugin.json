@@ -1,0 +1,26 @@
+{
+  "schema": "yodx-plugin-v1",
+  "apiVersion": "1",
+  "id": "song367.open-courses",
+  "publisher": "Song367",
+  "version": "1.0.0",
+  "name": "开放课程",
+  "description": "用两页听觉小课体验公开来源导入。可单独导入一课，附有可播放的原创声音示例。",
+  "contributes": {
+    "source": {
+      "scope": "https://raw.githubusercontent.com/Song367/yodx-open-courses/main/courses/",
+      "start": "https://raw.githubusercontent.com/Song367/yodx-open-courses/main/courses/page-1.json",
+      "items": "catalog.lessons",
+      "next": "catalog.next",
+      "fields": {
+        "id": "slug",
+        "title": "name",
+        "url": "permalink",
+        "text": "lesson",
+        "media": "sample.src",
+        "sha256": "sample.digest"
+      },
+      "mediaScope": "https://raw.githubusercontent.com/Song367/yodx-open-courses/main/courses/audio/"
+    }
+  }
+}

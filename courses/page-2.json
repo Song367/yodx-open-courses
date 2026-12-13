@@ -1,0 +1,27 @@
+{
+  "catalog": {
+    "lessons": [
+      {
+        "slug": "pitch",
+        "name": "听见音高 · 两个音的距离",
+        "permalink": "https://raw.githubusercontent.com/Song367/yodx-open-courses/main/courses/pitch.json",
+        "lesson": "播放示例。第一个声音是每秒振动 330 次的正弦波，第二个是每秒 660 次。频率翻倍，我们听到的音高升高了一个八度。最后回到第一个音，听听它和开头是否相同。",
+        "sample": {
+          "src": "https://raw.githubusercontent.com/Song367/yodx-open-courses/main/courses/audio/pitch.wav",
+          "digest": "4a97611844910a62b2d8aede80d0a458201455fd0fc3d544ba9156552681a807"
+        }
+      },
+      {
+        "slug": "level",
+        "name": "强弱变化 · 同一个音",
+        "permalink": "https://raw.githubusercontent.com/Song367/yodx-open-courses/main/courses/level.json",
+        "lesson": "听三个连续的音。音高保持不变，中间的声音更强。示例只改变振幅，三个声音的频率都保持在 440 Hz。",
+        "sample": {
+          "src": "https://raw.githubusercontent.com/Song367/yodx-open-courses/main/courses/audio/level.wav",
+          "digest": "e3cbc2e6adf5d2bd703bea4b3dbaf53f4e9bdb8c7147a78eb094a2a40c0174f0"
+        }
+      }
+    ],
+    "next": null
+  }
+}
